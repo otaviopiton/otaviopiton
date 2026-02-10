@@ -7,7 +7,7 @@ I'm a developer passionate about technology and problem-solving.
 
 <p>
 <a href="https://www.linkedin.com/in/otavio-piton">
-<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
+<img color="blue" align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
 </a>
 </p>
 <br />
